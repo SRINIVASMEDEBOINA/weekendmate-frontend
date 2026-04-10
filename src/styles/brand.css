@@ -1,0 +1,102 @@
+/* Weekend Mate — app icon + wordmark (used across landing, dashboard, auth) */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Satisfy&display=swap');
+
+.wm-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.wm-brand--stack {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.wm-brand__logo {
+  height: 40px;
+  width: auto;
+  max-width: min(200px, 42vw);
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+  margin-right: -5px;
+}
+
+.wm-brand__logo--sm {
+  height: 34px;
+}
+
+.wm-brand__logo--md {
+  height: 40px;
+}
+
+.wm-brand__logo--nav {
+  height: 50px;
+}
+
+.wm-brand__logo--footer {
+  height: 56px;
+}
+
+.wm-brand__logo--dashboard {
+  height: 44px;
+}
+
+@media (max-width: 640px) {
+  .wm-brand__logo--dashboard {
+    height: 38px;
+  }
+  .wm-brand__logo--nav {
+    height: 42px;
+  }
+  .wm-brand__logo--footer {
+    height: 48px;
+  }
+}
+
+/* Script-style wordmark: cool “Weekend” + warm “Mate” (matches app icon vibe) */
+.wm-brand__wordmark {
+  display: inline-flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  font-family: 'Satisfy', cursive;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.wm-brand__weekend {
+  color: #a8e0f5;
+  text-shadow:
+    0 0 20px rgba(120, 200, 240, 0.5),
+    0 2px 14px rgba(60, 140, 200, 0.25);
+}
+
+.wm-brand__mate {
+  margin-left: 0.08em;
+  background: linear-gradient(120deg, #fff4c4 0%, #f0c060 38%, #e09030 72%, #d07018 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 10px rgba(240, 180, 80, 0.4));
+}
+
+.wm-brand__wordmark--nav {
+  font-size: clamp(1.4rem, 3.8vw, 1.75rem);
+}
+
+.wm-brand__wordmark--footer {
+  font-size: clamp(1.55rem, 4vw, 1.95rem);
+}
+
+.wm-brand__wordmark--dashboard {
+  font-size: clamp(1.2rem, 2.4vw, 1.42rem);
+}
+
+.wm-brand__wordmark--auth {
+  font-size: clamp(1.5rem, 4vw, 1.85rem);
+}
